@@ -4,4 +4,8 @@
 
 We @ amethyst.host want to be as dev-friendly as possible. That's why we provide special benefits for our customers. When you purchase any product from us, you will get an API key E-Mailed to you alongside your order. This API key serves as an authentication method for premium-only API.  
   
-**All APIs use the GET method to retrieve data.**
+**All APIs use the GET method to retrieve data.**  
+  
+## Examples
+### Non-Premium
+`https://amethyst.host/api/redirect.html?bg=abc58e`
