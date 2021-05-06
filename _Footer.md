@@ -1,1 +1,1 @@
-[Amethyst.host](https://amethyst.host)
+[© Amethyst.host](https://amethyst.host)
