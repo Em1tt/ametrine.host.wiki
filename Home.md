@@ -9,4 +9,7 @@ We @ amethyst.host want to be as dev-friendly as possible. That's why we provide
 ## Examples
 ### Errors
 `https://amethyst.host/api/redirect.html?bg=ab`  
-^^ will return an error, because the `bg` query doesn't contain a valid HEX value. The page itself will handle this and show you what the error is.
+The URL above will return an error, because the `bg` query doesn't contain a valid HEX value. The page itself will handle this and show you what the error is.  
+
+## Planned
+* Add WAY more documentation
