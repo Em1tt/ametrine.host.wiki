@@ -7,5 +7,6 @@ We @ amethyst.host want to be as dev-friendly as possible. That's why we provide
 **All APIs use the GET method to retrieve data.**  
   
 ## Examples
-### Non-Premium
-`https://amethyst.host/api/redirect.html?bg=abc58e`
+### Errors
+`https://amethyst.host/api/redirect.html?bg=ab`  
+^^ will return an error, because `bg=ab` query doesn't contain a valid HEX value. The page itself will handle this and show you what the error is.
